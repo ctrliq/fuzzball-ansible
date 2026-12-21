@@ -1,5 +1,7 @@
 # fuzzball-ansible deployment automation
 
+2026-12-21: Archiving per conversation w/ Jonathon Anders via Slack, "The team agrees that it can be archived."
+
 `fuzzball-ansible` automates the process of deploying Fuzzball.
 It can be used both as an Ansible collection and as an Ascender / AWX project.
 
